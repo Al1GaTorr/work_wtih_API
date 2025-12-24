@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random User Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Random User Explorer</h1>
+            <p>Discover random users and their country information</p>
+        </header>
+
+        <div class="generate-section">
+            <button id="generateBtn" class="generate-btn">Generate Random User</button>
+            <div id="loading" class="loading hidden">Loading...</div>
+        </div>
+
+        <div id="content" class="content hidden">
+            <!-- User Information Section -->
+            <section class="user-section">
+                <h2>User Information</h2>
+                <div class="user-card">
+                    <img id="userImage" class="user-image" src="" alt="User Profile">
+                    <div class="user-details">
+                        <div class="detail-row">
+                            <span class="label">Name:</span>
+                            <span id="userName"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Gender:</span>
+                            <span id="userGender"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Age:</span>
+                            <span id="userAge"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Date of Birth:</span>
+                            <span id="userDob"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Location:</span>
+                            <span id="userLocation"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Address:</span>
+                            <span id="userAddress"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Country Information Section -->
+            <section class="country-section">
+                <h2>Country Information</h2>
+                <div class="country-card">
+                    <img id="countryFlag" class="country-flag" src="" alt="Country Flag">
+                    <div class="country-details">
+                        <div class="detail-row">
+                            <span class="label">Country:</span>
+                            <span id="countryName"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Capital:</span>
+                            <span id="countryCapital"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Languages:</span>
+                            <span id="countryLanguages"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Currency:</span>
+                            <span id="countryCurrency"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exchange Rate Section -->
+                <div class="exchange-section">
+                    <h3>Exchange Rates</h3>
+                    <div id="exchangeRates" class="exchange-rates"></div>
+                </div>
+            </section>
+
+            <!-- News Section -->
+            <section class="news-section">
+                <h2>Latest News</h2>
+                <div id="newsContainer" class="news-container"></div>
+            </section>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
